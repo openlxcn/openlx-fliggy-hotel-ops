@@ -2,6 +2,8 @@
 
 **让每一间好房，被认真经营。** 从供货价、日历房到套餐预约与结算，把信息变成可执行、可复查的经营动作。
 
+> 公司主体：云南法匠科技有限公司。代码开发过程中采用 Grok 辅助编写。
+
 [产品官网](https://feizhu.openlx.cn) · [完整报告示例](https://feizhu.openlx.cn/reports) · [安装包与版本](https://github.com/openlxcn/openlx-fliggy-hotel-ops/releases) · [会员中心](https://feizhu.openlx.cn/account)
 
 [多平台安装与发布状态](docs/PLATFORM-PUBLISHING.md) · [魔搭公开技能](https://modelscope.cn/skills/openlx/openlx-fliggy-hotel-ops)
@@ -93,4 +95,4 @@ npm start
 |---|---|
 | ![OpenLX服务群](public/assets/service-group-qr.png) | ![技术负责人](public/assets/personal-qr.png) |
 
-二维码与wx.openlx.cn保持一致。OpenLX / 法匠科技。独立第三方经营工具，未宣称飞猪官方合作或保证业绩。
+二维码与wx.openlx.cn保持一致。OpenLX / 云南法匠科技有限公司。独立第三方经营工具，未宣称飞猪官方合作或保证业绩。
